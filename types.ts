@@ -1,0 +1,48 @@
+
+export interface EducationOffice {
+  code: string;
+  name: string;
+}
+
+export interface SchoolInfo {
+  ATPT_OFCDC_SC_CODE: string;
+  SD_SCHUL_CODE: string;
+  SCHUL_NM: string;
+  ORG_RDNMA: string;
+}
+
+export interface MealInfo {
+  MLSV_YMD: string;
+  MMEAL_SC_NM: string;
+  CAL_INFO: string;
+  DDISH_NM: string;
+  ORPLC_INFO: string;
+  NTR_INFO: string;
+}
+
+export interface SearchParams {
+  officeCode: string;
+  schoolName: string;
+  startDate: string;
+  endDate: string;
+}
+
+export const EDUCATION_OFFICES: EducationOffice[] = [
+  { code: 'J10', name: '경기도교육청' },
+  { code: 'B10', name: '서울특별시교육청' },
+  { code: 'C10', name: '부산광역시교육청' },
+  { code: 'D10', name: '대구광역시교육청' },
+  { code: 'E10', name: '인천광역시교육청' },
+  { code: 'F10', name: '광주광역시교육청' },
+  { code: 'G10', name: '대전광역시교육청' },
+  { code: 'H10', name: '울산광역시교육청' },
+  { code: 'I10', name: '세종특별자치시교육청' },
+  { code: 'K10', name: '강원특별자치도교육청' },
+  { code: 'L10', name: '충청북도교육청' },
+  { code: 'M10', name: '충청남도교육청' },
+  { code: 'N10', name: '전북특별자치도교육청' },
+  { code: 'O10', name: '전라남도교육청' },
+  { code: 'P10', name: '경상북도교육청' },
+  { code: 'Q10', name: '경상남도교육청' },
+  { code: 'R10', name: '제주특별자치도교육청' },
+];
